@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>GREEN-API Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>GREEN-API</h1>
+
+<div class="container">
+    <div class="left-panel">
+
+        <div class="connection">
+
+            <input type="text" id="idInstance"
+                   placeholder="idInstance">
+
+            <input type="password" id="apiTokenInstance"
+                   placeholder="apiTokenInstance">
+
+            <button id="getSettings">getSettings</button>
+
+            <button id="getStateInstance">getStateInstance</button>
+
+        </div>
+
+        <div class="send-message">
+
+            <input type="text" id="messagePhone"
+                   placeholder="Номер телефона">
+
+            <textarea id="messageText"
+                      placeholder="Hello World!"></textarea>
+
+            <button id="sendMessage">sendMessage</button>
+
+        </div>
+
+        <div class="send-file">
+
+            <input type="text" id="filePhone"
+                   placeholder="Номер телефона">
+
+            <input type="url" id="fileUrl"
+                   placeholder="https://example.com/file.png">
+
+            <button id="sendFileByUrl">sendFileByUrl</button>
+
+        </div>
+    </div>
+    <div class="response">
+        <label for="response">Ответ:</label>
+
+        <textarea id="response" readonly></textarea>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
